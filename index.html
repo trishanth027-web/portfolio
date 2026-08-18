@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trishanth | CSE Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <a href="#home" class="logo">Trishanth<span>.</span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">☰</button>
+    <nav id="nav">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-text">
+        <p class="eyebrow">3rd Year B.Tech CSE Student</p>
+        <h1>Hi, I'm <span>Trishanth</span></h1>
+        <h2>I Love <span id="typing"></span></h2>
+        <p>
+          I'm a Computer Science and Engineering student at CMR University,
+          passionate about programming, app development and Artificial Intelligence.
+        </p>
+        <div class="buttons">
+          <a href="#projects" class="btn primary">View My Work</a>
+          <a href="#contact" class="btn secondary">Contact Me</a>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <div class="avatar">T</div>
+        <h3>Trishanth</h3>
+        <p>Computer Science & Engineering</p>
+        <div class="mini-tags">
+          <span>Programming</span>
+          <span>App Development</span>
+          <span>AI</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <p class="eyebrow">About Me</p>
+      <h2>Turning ideas into <span>technology</span></h2>
+      <p class="section-intro">
+        I enjoy learning how software works and building practical solutions.
+        My main interests are programming, mobile application development and AI.
+        Outside technology, I love singing songs.
+      </p>
+
+      <div class="info-grid">
+        <div class="info-card">
+          <div class="icon">🎓</div>
+          <h3>Education</h3>
+          <p>B.Tech in Computer Science and Engineering</p>
+          <small>CMR University</small>
+        </div>
+        <div class="info-card">
+          <div class="icon">💻</div>
+          <h3>Interests</h3>
+          <p>Programming, App Development & Artificial Intelligence</p>
+        </div>
+        <div class="info-card">
+          <div class="icon">🎵</div>
+          <h3>Hobby</h3>
+          <p>Singing songs and exploring music</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section alt">
+      <p class="eyebrow">My Skills</p>
+      <h2>What I'm <span>learning & building</span></h2>
+
+      <div class="skills-grid">
+        <div class="skill">
+          <div class="skill-top"><span>Programming</span><span>90%</span></div>
+          <div class="bar"><i style="width:90%"></i></div>
+        </div>
+        <div class="skill">
+          <div class="skill-top"><span>App Development</span><span>80%</span></div>
+          <div class="bar"><i style="width:80%"></i></div>
+        </div>
+        <div class="skill">
+          <div class="skill-top"><span>Artificial Intelligence</span><span>75%</span></div>
+          <div class="bar"><i style="width:75%"></i></div>
+        </div>
+        <div class="skill">
+          <div class="skill-top"><span>Web Development</span><span>85%</span></div>
+          <div class="bar"><i style="width:85%"></i></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <p class="eyebrow">Projects</p>
+      <h2>Things I've <span>worked on</span></h2>
+
+      <div class="project-grid">
+        <article class="project-card">
+          <div class="project-number">01</div>
+          <h3>Student Reminder & Guidance System</h3>
+          <p>
+            A student-focused system designed to help manage academic tasks,
+            reminders and productivity with simple AI-based guidance.
+          </p>
+          <div class="project-tags"><span>AI</span><span>Web</span><span>Productivity</span></div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-number">02</div>
+          <h3>Typing Game</h3>
+          <p>
+            An interactive typing game built to practice typing speed and
+            accuracy, with gameplay and score tracking.
+          </p>
+          <div class="project-tags"><span>Python</span><span>GUI</span><span>Game</span></div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-number">03</div>
+          <h3>Student Attendance System</h3>
+          <p>
+            A student attendance project focused on recording, storing and
+            managing attendance information efficiently.
+          </p>
+          <div class="project-tags"><span>Java</span><span>File Handling</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <p class="eyebrow">Contact</p>
+      <h2>Let's <span>connect</span></h2>
+      <p class="section-intro">
+        Interested in technology, collaboration or just want to say hello?
+        Feel free to reach out.
+      </p>
+
+      <div class="contact-grid">
+        <a href="mailto:trishanth.s@cmr.edu.in" class="contact-card">
+          <strong>✉ Email</strong>
+          <span>trishanth.s@cmr.edu.in</span>
+        </a>
+        <a href="tel:+918197489413" class="contact-card">
+          <strong>☎ Phone</strong>
+          <span>+91 8197489413</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Trishanth. Built with HTML, CSS & JavaScript.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
